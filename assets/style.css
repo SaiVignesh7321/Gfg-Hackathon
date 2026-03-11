@@ -1,0 +1,162 @@
+/* Custom CSS for InsightGPT Premium UI - ThoughtSpot Theme */
+
+/* Hide default Streamlit elements */
+[data-testid="stSidebar"] {
+    display: none;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(0, 0, 0, 0);
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+/* Base Body Styles */
+.main {
+    background-color: #070b14;
+    color: #ffffff;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Glassmorphism Background for Hero */
+.hero-bg {
+    background: radial-gradient(circle at 80% 20%, rgba(0, 218, 255, 0.08) 0%, rgba(7, 11, 20, 1) 40%);
+    padding: 100px 0;
+}
+
+/* Premium Top Navbar */
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    background: rgba(7, 11, 20, 0.75);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.3s;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #00daff;
+    opacity: 1;
+}
+
+.nav-logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: -1.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Custom Buttons - Inspired by ThoughtSpot */
+.btn-cyan {
+    background-color: #00daff;
+    color: #0d1117;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.btn-cyan:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 218, 255, 0.3);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-outline:hover {
+    border-color: #00daff;
+    color: #00daff;
+    background: rgba(0, 218, 255, 0.05);
+}
+
+/* Cards */
+.metric-card {
+    background: #101621;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 24px;
+    border-radius: 16px;
+    transition: border-color 0.3s;
+}
+
+.metric-card:hover {
+    border-color: rgba(0, 218, 255, 0.4);
+}
+
+/* Chat Bubbles - ChatGPT Style */
+.stChatMessage {
+    background: rgba(16, 22, 33, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 20px !important;
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px !important;
+    padding: 10px 15px !important;
+}
+
+/* User Bubble Alignment */
+[data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-user"]) {
+    margin-left: auto !important;
+    border-color: rgba(0, 218, 255, 0.2) !important;
+    max-width: 80%;
+}
+
+[data-testid="stChatMessage"]:has([data-testid="chatAvatarIcon-assistant"]) {
+    margin-right: auto !important;
+    max-width: 85%;
+}
+
+/* Ensure spacing at bottom for sticky input */
+.main .block-container {
+    padding-bottom: 120px;
+}
+
+/* Hide Streamlit status widget */
+[data-testid="stStatusWidget"] {
+    visibility: hidden;
+}
